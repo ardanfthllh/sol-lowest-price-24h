@@ -31,3 +31,11 @@ node main.ts
 
 Writes `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt` when set, for
 local testing). Deterministic: every run writes the exact same line.
+
+## Gate notes
+
+- Entry is 142 characters (gate: 1–180), single line, UTF-8, not
+  whitespace-only.
+- Standard library only, no network access, no external data files.
+- `/output` is never removed — only created if missing and `entry.txt`
+  overwritten — so the grader's mount point stays intact.
